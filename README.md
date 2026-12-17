@@ -64,6 +64,9 @@ The **OSINT Framework** is a powerful, categorized collection of tools and metho
 | [CheckUsernames](https://checkusernames.com) | Website |
 | [Social Analyzer](https://github.com) | GitHub |
 | [Maigret](https://github.com) | GitHub |
+| [UserSearch](https://usersearch.com/) | Website (free + paid) |
+
+UserSearch combines username, email and phone research with public and premium data in one platform. Some username searches need no account; full access requires an account, and premium data is paid.
 
 ## 📧 Email Address
 
