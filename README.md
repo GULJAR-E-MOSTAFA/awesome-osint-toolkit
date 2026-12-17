@@ -127,6 +127,7 @@ The **OSINT Framework** is a powerful, categorized collection of tools and metho
 | [Spoonbill](https://spoonbill.io) | Website |
 | [Pipl](https://pipl.com) | Website |
 | [Twitonomy](https://twitonomy.com) | Website |
+| [SnapDataHub](https://snapdatahub.com) | Website |
 | [Mentionmapp](https://mentionmapp.com) | Website |
 | [PeopleLooker](https://peoplelooker.com) | Website |
 
